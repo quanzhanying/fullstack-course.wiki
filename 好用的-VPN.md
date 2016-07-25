@@ -1,2 +1,5 @@
 * http://expressvpn.com
 * http://duotai.org
+
+* http://vpn520.net
+价格比较便宜，美国服务器，一年仅150。联通，电信，支持较好，移动未测试。长城，类似宽带支持的不好。
