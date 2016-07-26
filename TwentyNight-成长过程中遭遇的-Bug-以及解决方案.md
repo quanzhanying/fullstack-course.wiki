@@ -3,7 +3,8 @@
 
 2016-07-26 16:12:56
 
-Bug 描述：
+Bug 描述：参数一直为 `nil`
+
 最开始通过以下代码生成 model
 
 `rails g model job title:string description:text wage_upper_bound:integer wage_lower_bound:integer`
