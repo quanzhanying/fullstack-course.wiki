@@ -9,7 +9,7 @@
 ![](http://imageshack.com/a/img921/5808/CWFxuC.png)
 
 
-![](http://imageshack.com/a/img924/8729/e2bb5j.jpg)
+![](http://imageshack.com/a/img921/4208/2hV2uu.jpg)
 
 
 [Download PDF](https://www.dropbox.com/s/enz17kvp9colmwr/Atom%20Editor%20Cheat%20Sheet.pdf?dl=0)
