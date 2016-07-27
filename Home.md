@@ -5,4 +5,3 @@
 * [[Ruby Basic]]
 * [[Rails Basic]]
 * [[好用的 VPN ]]
-* [[Git 操作]]
