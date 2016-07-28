@@ -7,4 +7,4 @@
 
 这时回到之前的窗口，卡住的命令行会自动结束，然后就可以重新运行你需要的rails指令了。
 
-update 2016-07-28:刚刚在运行bundle install的时候命令行也是卡住不动，切换sourece到taobao也没有见效，然后spring stop一下就又可以bunlde install了。
+update 2016-07-28:刚刚在运行bundle install的时候命令行也是卡住不动，切换sourece到taobao也没有见效，然后spring stop一下就又可以bundle install了。
