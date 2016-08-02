@@ -4,7 +4,7 @@
 
 * https://atom.io/packages/erb-helper 快速在erb文件里打出<% %>(CTRL+.) <%= %>(CTRL+SHIFT+.) 
 
-*https://atom.io/packages/tree-view-open-files 将打开的文件以树形结构显示在左上角,未保存的文件前面会有标识
+* https://atom.io/packages/tree-view-open-files 将打开的文件以树形结构显示在左上角,未保存的文件前面会有标识
 
 * https://atom.io/packages/compare-files
 
