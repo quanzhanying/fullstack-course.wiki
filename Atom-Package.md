@@ -1,4 +1,4 @@
-* https://atom.io/packages/atom-beautify 自动整理文章代码
+* https://atom.io/packages/atom-beautify 自动格式化代码(调整代码格式)
 
 * https://atom.io/packages/file-icons 为不同的文件添加icon,增加辨识度
 
