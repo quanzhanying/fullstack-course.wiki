@@ -35,6 +35,7 @@ end
 `rails g migration Add<Anything>To<TableName> [columnName:type]`
 
 举例，在Products的表格中，添加一列quantity，类型为integer。
+
 跑指令`rails g migration AddQuantityToProducts quantity:integer`，生成的数据库文件。
 
 ```db/migrate/20160805042454_add_quantity_to_products.rb
@@ -63,6 +64,7 @@ end
 `rails g migration Remove<Anything>To<TableName> [columnName:type]`
 
 举例，移除刚刚添加的那一行quantity。
+
 跑指令`rails g migration RemoveQnantityFromProducts quantity:integer`，生成的数据库文件。
 
 ``` db/migrate/20160805042834_remove_quantity_from_products.rb
@@ -87,11 +89,14 @@ end
 ```
 
 ## 添加空的migration
+
 做更加灵活的修改。
+
 `rails g migration <name>`
 
 
 举例，为price添加默认值1.0。
+
 跑`rails g migration AddPriceDefaultValue`，在生成的数据库文件里，添加`change_column :products, :price, :float, default:1.0`。
 
 ```db/migrate/20160805043112_add_price_default_value.rb
