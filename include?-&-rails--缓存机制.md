@@ -37,7 +37,7 @@ customer.orders.size            # uses the cached copy of orders
 customer.orders(true).empty?    # discards the cached copy of orders
                                 # and goes back to the database
 ```
-注意，使用 include? 等方法检查唯一性可能导致条件竞争。不要使用 include? 确保关联的唯一性。还是以前面的文章模型为例，下面的代码会导致条件竞争，因为多个用户可能会同时执行这一操作：
+注意，使用 include? 等方法检查唯一性可能导致条件竞争。不要使用 include? 确保关联的唯一性。以Post模型为例，下面的代码会导致条件竞争，因为多个用户可能会同时执行这一操作：
 ```
 person.posts << post unless person.posts.include?(post)
 ```
