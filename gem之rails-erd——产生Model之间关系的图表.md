@@ -1,5 +1,6 @@
 1.安装 Graphviz：
-`brew install graphviz`
+`brew install graphviz`  
+
 2.安装 Rails ERD,在gem里面修改如下：
 ```
 group :development do
