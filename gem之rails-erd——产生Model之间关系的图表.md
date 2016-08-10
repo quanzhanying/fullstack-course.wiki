@@ -1,0 +1,12 @@
+1.安装 Graphviz：
+`brew install graphviz`
+2.安装 Rails ERD,在gem里面修改如下：
+```
+group :development do
+  gem "rails-erd"
+end
+```
+3.在终端里执行
+`rake erd`
+
+会生成一个pdf文件erd.pdf，在你的项目文件夹里~
