@@ -2,14 +2,13 @@
 `brew install graphviz`  
 
 2.安装 Rails ERD,在Gemfile里面修改如下：
-``` Gemfile
+``` 
 group :development do
   gem "rails-erd"
 end
 ```
-```
-bundle install
-````
+`bundle install`
+
 3.在终端里执行
 `rake erd`
 
