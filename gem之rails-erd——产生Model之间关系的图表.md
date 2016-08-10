@@ -11,3 +11,5 @@ end
 `rake erd`
 
 会生成一个pdf文件erd.pdf，在你的项目文件夹里~
+
+详细内容见：http://rails-erd.rubyforge.org/install.html
