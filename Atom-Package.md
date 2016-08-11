@@ -11,3 +11,5 @@
 * https://atom.io/packages/emmet
 
 * https://atom.io/packages/platformio-ide-terminal
+
+* https://atom.io/packages/file-icons
