@@ -1,4 +1,4 @@
-# HTML / CSS 排版規則
+# 命名規則
 
 請遵照有語意 (semantic) 的命名法則。
 
@@ -17,3 +17,8 @@
   * 欲包裹文字區塊請用 span 或 div 標籤，視需求加上 display:block; 來達到區塊效果。
   * img 標籤都要用 div 包起來並限制大小。
   * Logo 請先用 h1 和 a 標籤包裹文字，再用 css 移走文字、置換成圖片。
+  * 勿寫 inline-style 或使用 `<style>`，一律使用 CSS 排版
+
+# 格線系統
+
+* 請使用 bootstrap 3 的格線系統定位
