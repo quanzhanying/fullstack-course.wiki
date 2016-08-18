@@ -28,4 +28,6 @@
 * 假圖請放在 public/images 下
 * CSS 用到的 images 請放在 app/assets/stylesheets/images 下
 
+# 絕對禁止事項
 
+* 禁止去外站拷貝整份 HTML 與 CSS，整團扔進 project 讓其他人無法維護
