@@ -22,3 +22,10 @@
 # 格線系統
 
 * 請使用 bootstrap 3 的格線系統定位
+
+# 圖片擺放位置
+
+* 假圖請放在 public/images 下
+* CSS 用到的 images 請放在 app/assets/stylesheets/images 下
+
+
